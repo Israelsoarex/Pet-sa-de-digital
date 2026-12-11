@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "DiabetesMed",
+    "slug": "diabetesmed",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/logo-diabetesmed.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/logo-diabetesmed.png",
+        "backgroundColor": "#076D7B"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/images/logo-diabetesmed.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/logo-diabetesmed.png",
+          "imageWidth": 220,
+          "resizeMode": "contain",
+          "backgroundColor": "#076D7B"
+        }
+      ]
+    ]
+  }
+}
